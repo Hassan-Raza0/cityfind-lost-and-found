@@ -1,0 +1,55 @@
+.form-page { padding-bottom: 72px; }
+.form-page-body {
+  display: grid; grid-template-columns: 1fr 290px;
+  gap: 28px; padding-top: 32px; align-items: flex-start;
+}
+
+/* Form Card */
+.form-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 34px 36px;
+  box-shadow: var(--shadow-sm);
+}
+.form-card-title {
+  font-size: 1.2rem; font-weight: 700; color: var(--text); margin-bottom: 7px;
+  font-family: 'Poppins', 'Inter', sans-serif; letter-spacing: -0.01em;
+}
+.form-card-subtitle {
+  font-size: 14px; font-weight: 400; color: var(--text-muted); margin-bottom: 30px;
+  padding-bottom: 22px; border-bottom: 2px solid var(--bg);
+  max-width: 55ch; line-height: 1.65;
+}
+
+/* Tips Panel */
+.tips-panel {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px; position: sticky; top: 88px;
+  box-shadow: var(--shadow-sm);
+}
+.tips-panel h3 {
+  font-size: 0.9rem; font-weight: 600; color: var(--text); margin-bottom: 18px;
+  padding-bottom: 13px; border-bottom: 2px solid var(--bg);
+  display: flex; align-items: center; gap: 7px;
+  font-family: 'Poppins', 'Inter', sans-serif; letter-spacing: 0;
+}
+.tips-list { list-style: none; display: flex; flex-direction: column; gap: 11px; margin-bottom: 22px; }
+.tips-list li {
+  font-size: 13px; color: var(--text-muted); padding-left: 22px;
+  position: relative; line-height: 1.6;
+}
+.tips-list li::before {
+  content: '✓'; position: absolute; left: 0;
+  color: var(--success); font-weight: 700; font-size: 13px;
+}
+.tip-highlight {
+  background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+  border: 1px solid #FDE68A; border-radius: var(--radius-sm);
+  padding: 15px 16px; font-size: 13px; color: #92400E; line-height: 1.6;
+}
+.tip-highlight strong { color: #78350F; display: block; margin-bottom: 5px; font-size: 13px; }
+
+@media (max-width: 840px) {
+  .form-page-body { grid-template-columns: 1fr; }
+  .tips-panel { display: none; }
+  .form-card { padding: 24px 20px; }
+}

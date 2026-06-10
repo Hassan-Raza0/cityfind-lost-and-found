@@ -1,0 +1,68 @@
+.footer {
+  background: linear-gradient(180deg, #0B1628 0%, #0F172A 100%);
+  color: #94A3B8; padding: 64px 0 32px; margin-top: 0;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.footer-grid {
+  display: grid; grid-template-columns: 2.2fr 1fr 1fr;
+  gap: 56px; margin-bottom: 52px;
+}
+
+/* Brand column */
+.footer-brand-name {
+  font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.2rem; font-weight: 700;
+  color: #fff; margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+  letter-spacing: 0;
+}
+.footer-brand-icon {
+  width: 32px; height: 32px;
+  background: linear-gradient(135deg,#2563EB,#1D4ED8);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+  font-size: 0.95rem; box-shadow: 0 2px 8px rgba(37,99,235,0.35);
+}
+.footer-tagline {
+  font-size: 14px; line-height: 1.75; max-width: 30ch; color: #64748B; margin-bottom: 24px;
+}
+.footer-socials { display: flex; gap: 10px; }
+.footer-social-btn {
+  width: 36px; height: 36px; border-radius: 9px;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  color: #64748B; text-decoration: none; font-size: 14px;
+  transition: all 0.18s;
+}
+.footer-social-btn:hover { background: rgba(37,99,235,0.20); border-color: rgba(37,99,235,0.30); color: #60A5FA; }
+
+/* Nav columns */
+.footer h4 {
+  color: #fff; font-size: 11.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin-bottom: 18px; font-family: 'Inter', sans-serif;
+}
+.footer ul { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+.footer ul a {
+  color: #64748B; text-decoration: none; font-size: 14px;
+  transition: color 0.15s; display: flex; align-items: center; gap: 6px;
+}
+.footer ul a:hover { color: #fff; }
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #1E293B; padding-top: 28px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 14px; font-size: 13px;
+}
+.footer-bottom p { color: #475569; max-width: none; }
+.footer-bottom-links { display: flex; gap: 24px; }
+.footer-bottom-links span { color: #334155; font-size: 13px; }
+
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+  .footer-tagline { max-width: 100%; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer { padding: 48px 0 28px; }
+}
